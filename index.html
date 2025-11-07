@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Railway Station Portfolio</title>
+  <link rel="shortcut icon" href="/images/icon.jpg" type="image/x-icon">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR START -->
+ <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand text-warning fw-bold" href="#">
+      🚆 Indian Railways
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Our Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#schedule">Train Schedule</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Our Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#location">Our Location</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- NAVBAR END -->
+
+  <!-- SECTION PLACEHOLDERS -->
+  <section id="home">
+  <div>
+    <h1 class="fw-bold text-warning">Welcome to Indian Railway Station</h1>
+    <p class="lead text-light mb-4">Connecting People, Places & Progress</p>
+    <a href="#about" class="btn btn-warning btn-lg fw-bold">Explore Now</a>
+  </div>
+</section>
+
+
+  <!-- ABOUT US SECTION -->
+<section id="about" class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-uppercase text-primary">About Us</h2>
+      <p class="text-muted">Learn more about our station and our journey.</p>
+    </div>
+
+    <div class="row align-items-center">
+      <div class="col-md-6 mb-4 mb-md-0">
+        <img src="/images/Railway img1.jpg" alt="Railway Station" class="img-fluid rounded shadow">
+      </div>
+      <div class="col-md-6">
+        <h3 class="fw-semibold">Welcome to Indian Railway Station</h3>
+        <p class="text-muted">
+          Our station is one of the busiest and most modern railway junctions in the country,
+          connecting millions of passengers daily. With advanced facilities, real-time train tracking,
+          and passenger assistance, we ensure every journey is safe and comfortable.
+        </p>
+        <p class="text-muted">
+          We focus on innovation, cleanliness, and convenience — ensuring our passengers
+          experience world-class rail travel across India.
+        </p>
+        <a href="#services" class="btn btn-primary mt-2">Explore Our Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUR SERVICES SECTION -->
+<section id="services" class="py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-uppercase text-warning">Our Services</h2>
+      <p class="text-muted">Facilities and services available at our station</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card border-0 shadow h-100 text-center p-4">
+          <div class="card-body">
+            <i class="bi bi-train-front display-4 text-primary mb-3"></i>
+            <h5 class="fw-bold">Train Information Desk</h5>
+            <p class="text-muted">Real-time updates and travel guidance available 24/7 at our helpdesk.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card border-0 shadow h-100 text-center p-4">
+          <div class="card-body">
+            <i class="bi bi-wifi display-4 text-success mb-3"></i>
+            <h5 class="fw-bold">Free Wi-Fi Zone</h5>
+            <p class="text-muted">Stay connected with complimentary high-speed internet throughout the station.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card border-0 shadow h-100 text-center p-4">
+          <div class="card-body">
+            <i class="bi bi-cup-hot display-4 text-danger mb-3"></i>
+            <h5 class="fw-bold">Food & Refreshments</h5>
+            <p class="text-muted">Enjoy delicious meals, snacks, and beverages from our premium vendors.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- TRAIN SCHEDULE SECTION -->
+<section id="schedule" class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-uppercase text-primary">Train Schedule</h2>
+      <p class="text-muted">Check out the latest train arrivals and departures</p>
+    </div>
+
+    <div class="table-responsive">
+      <table class="table table-bordered table-striped text-center align-middle shadow-sm">
+        <thead class="table-dark">
+          <tr>
+            <th>Train No</th>
+            <th>Train Name</th>
+            <th>From</th>
+            <th>To</th>
+            <th>Departure</th>
+            <th>Arrival</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>12627</td>
+            <td>Karnataka Express</td>
+            <td>New Delhi</td>
+            <td>Bangalore</td>
+            <td>07:20 AM</td>
+            <td>08:30 PM</td>
+            <td><span class="badge bg-success">On Time</span></td>
+          </tr>
+          <tr>
+            <td>12246</td>
+            <td>Duronto Express</td>
+            <td>Howrah</td>
+            <td>Pune</td>
+            <td>10:00 AM</td>
+            <td>04:15 AM</td>
+            <td><span class="badge bg-warning text-dark">Delayed</span></td>
+          </tr>
+          <tr>
+            <td>12622</td>
+            <td>Tamil Nadu Express</td>
+            <td>Chennai</td>
+            <td>New Delhi</td>
+            <td>09:15 PM</td>
+            <td>06:45 AM</td>
+            <td><span class="badge bg-success">On Time</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY SECTION -->
+<section id="gallery" class="py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-uppercase text-warning">Gallery</h2>
+      <p class="text-muted">A glimpse of our station and train moments</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4 col-sm-6">
+        <div class="gallery-card shadow-sm rounded overflow-hidden">
+          <img src="/images/gallery img1.jpg" alt="Train Image" class="img-fluid gallery-img">
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="gallery-card shadow-sm rounded overflow-hidden">
+          <img src="/images/gallery img2.jpg" alt="Train Image" class="img-fluid gallery-img">
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="gallery-card shadow-sm rounded overflow-hidden">
+          <img src="/images/gallery img3.jpg" alt="Train Image" class="img-fluid gallery-img">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUR PROJECTS SECTION -->
+<section id="projects" class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-uppercase text-primary">Our Projects</h2>
+      <p class="text-muted">Major developments and modernization projects at our railway station</p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Project 1 -->
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow">
+          <img src="/images/project1 img.webp" class="card-img-top" alt="Project 1">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Smart Ticketing System</h5>
+            <p class="card-text text-muted">
+              Implemented a digital ticketing solution with QR codes and cashless payment support.
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- Project 2 -->
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow">
+          <img src="/images/project2 img.webp" class="card-img-top" alt="Project 2">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Solar Panel Installation</h5>
+            <p class="card-text text-muted">
+              Station powered by 100% renewable solar energy, promoting green initiatives.
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- Project 3 -->
+      <div class="col-md-4">
+        <div class="card h-100 border-0 shadow">
+          <img src="/images/project3 img.webp" class="card-img-top" alt="Project 3">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Platform Modernization</h5>
+            <p class="card-text text-muted">
+              Modern waiting lounges, escalators, and LED display systems for passenger comfort.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT US SECTION -->
+<section id="contact" class="py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-uppercase text-warning">Contact Us</h2>
+      <p class="text-muted">We’d love to hear from you! Get in touch with us below.</p>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <form class="p-4 shadow rounded bg-light">
+          <div class="mb-3">
+            <label for="name" class="form-label fw-semibold">Full Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label fw-semibold">Email Address</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label fw-semibold">Message</label>
+            <textarea class="form-control" id="message" rows="4" placeholder="Write your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-100 py-2 fw-semibold">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION SECTION -->
+<section id="location" class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-uppercase text-primary">Our Location</h2>
+      <p class="text-muted">Take a quick tour of our station and find us easily on the map.</p>
+    </div>
+
+    <div class="row g-4 align-items-center">
+      <!-- YouTube Video -->
+      <div class="col-md-6">
+        <div class="ratio ratio-16x9 shadow-lg rounded overflow-hidden">
+        <iframe
+        src="https://www.youtube.com/embed/WXOFfYUnx1Q"
+        title="Walking in New Delhi RAILWAY STATION (NDLS) – 4K Tour"
+        allowfullscreen>
+        </iframe>
+
+        </div>
+      </div>
+      <!-- Google Map -->
+      <div class="col-md-6">
+        <div class="ratio ratio-16x9 shadow-lg rounded overflow-hidden">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.765188072947!2d77.5946!3d12.9716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670d8b7f8cf%3A0xa0f3a7e15b0f51ed!2sBangalore%20City%20Railway%20Station!5e0!3m2!1sen!2sin!4v1698931450496!5m2!1sen!2sin"
+            allowfullscreen
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="bg-dark text-light text-center py-3">
+  <p class="mb-0">© 2025 Indian Railway Station Portfolio | Designed by <strong>Ganeshan</strong></p>
+</footer>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+/* General Reset */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* Navbar Styling */
+.navbar {
+  transition: background-color 0.4s ease;
+}
+
+.navbar .nav-link {
+  color: #fff !important;
+  margin: 0 8px;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.navbar .nav-link:hover {
+  color: #ffc107 !important;
+  transform: scale(1.1);
+}
+
+/* Hero Section */
+#home {
+  background-image: url("/images/bg-img.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+section#home {
+  background: rgba(0, 0, 0, 0.6);
+  height: 100vh;
+  position: relative;
+  z-index: 1;
+}
+
+section#home::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+
+
+/* About Section */
+#about h2, #services h2 {
+  letter-spacing: 1px;
+}
+
+#about img {
+  border-radius: 15px;
+}
+
+/* Services Section */
+.card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-radius: 15px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Button */
+.btn-primary {
+  background-color: #0056b3;
+  border: none;
+  border-radius: 25px;
+  transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #003d80;
+}
+
+/* Train Schedule */
+#schedule table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#schedule th {
+  background-color: #0d6efd;
+  color: white;
+}
+
+/* Gallery Section */
+.gallery-card {
+  transition: transform 0.4s, box-shadow 0.4s;
+  border-radius: 15px;
+}
+
+.gallery-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+
+/* Projects Section */
+#projects .card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-radius: 15px;
+}
+
+#projects .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+#projects .card-img-top {
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+/* Contact Form */
+#contact form {
+  border-radius: 15px;
+}
+
+#contact input,
+#contact textarea {
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 8px rgba(13, 110, 253, 0.3);
+  outline: none;
+}
+
+/* Footer */
+footer {
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
